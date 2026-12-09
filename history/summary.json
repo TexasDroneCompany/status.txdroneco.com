@@ -4,19 +4,19 @@
     "url": "https://dronevision.txdroneco.com/login",
     "icon": "https://icons.duckduckgo.com/ip3/dronevision.txdroneco.com.ico",
     "slug": "drone-vision-portal",
-    "status": "down",
-    "uptime": "100.00%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "100.00%",
+    "status": "up",
+    "uptime": "99.99%",
+    "uptimeDay": "99.44%",
+    "uptimeWeek": "99.92%",
+    "uptimeMonth": "99.98%",
+    "uptimeYear": "99.99%",
     "time": 379,
-    "timeDay": 171,
-    "timeWeek": 246,
-    "timeMonth": 279,
+    "timeDay": 241,
+    "timeWeek": 261,
+    "timeMonth": 282,
     "timeYear": 379,
     "dailyMinutesDown": {
-      "2026-12-09": 0
+      "2026-12-09": 8
     }
   },
   {
