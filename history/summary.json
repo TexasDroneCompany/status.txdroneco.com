@@ -93,5 +93,41 @@
     "timeMonth": 95,
     "timeYear": 99,
     "dailyMinutesDown": {}
+  },
+  {
+    "name": "DroneService Pro",
+    "url": "https://app.droneservicepro.com/sign-in",
+    "icon": "https://icons.duckduckgo.com/ip3/app.droneservicepro.com.ico",
+    "slug": "drone-service-pro",
+    "status": "up",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
+    "time": 0,
+    "timeDay": 0,
+    "timeWeek": 0,
+    "timeMonth": 0,
+    "timeYear": 0,
+    "dailyMinutesDown": {}
+  },
+  {
+    "name": "DroneService Pro Website",
+    "url": "https://droneservicepro.com",
+    "icon": "https://icons.duckduckgo.com/ip3/droneservicepro.com.ico",
+    "slug": "drone-service-pro-website",
+    "status": "up",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
+    "time": 0,
+    "timeDay": 0,
+    "timeWeek": 0,
+    "timeMonth": 0,
+    "timeYear": 0,
+    "dailyMinutesDown": {}
   }
 ]

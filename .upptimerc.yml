@@ -37,6 +37,15 @@ sites:
       - 200
       - 401
 
+  # DroneService Pro platform (Vercel). /sign-in is an unauthenticated 200
+  # rendered by the app server, so it proves more than the static root does.
+  - name: DroneService Pro
+    url: https://app.droneservicepro.com/sign-in
+
+  # DroneService Pro landing page (dsp-website Cloudflare Worker) on the apex.
+  - name: DroneService Pro Website
+    url: https://droneservicepro.com
+
 status-website:
   # Requires the Cloudflare CNAME: status -> texasdronecompany.github.io
   # (bare hostname, no path; DNS-only/gray cloud so the page outlives a CF outage)
